@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>3D Linear Transformations</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <canvas id="renderCanvas"></canvas>
+
+    <div id="ui">
+      <div id="panel">
+        <div class="panel-header">
+          <span class="panel-title">Преобразования 3D</span>
+          <button id="btn-theme" type="button">Тёмная тема</button>
+        </div>
+
+        <div class="cloud-row">
+          <input
+            id="cloud-count"
+            type="number"
+            min="4"
+            max="80"
+            value="20"
+            title="Число точек"
+          />
+          <button id="btn-delaunay" type="button">Облако Делоне</button>
+        </div>
+
+        <div class="add-row">
+          <select id="algo"></select>
+          <button id="btn-add" type="button">+ Добавить</button>
+        </div>
+
+        <div class="history-section">
+          <div class="history-caption">История операций (1 → 2 → …)</div>
+          <div id="history"></div>
+        </div>
+
+        <div class="buttons">
+          <button id="btn-reset" type="button">Сброс</button>
+          <button id="btn-clear" type="button">Очистить</button>
+        </div>
+
+        <div id="matrix-info">
+          <pre id="matrix-values"></pre>
+          <div id="det">det = 1.000</div>
+        </div>
+
+        <div id="count">Точек: 0 · Рёбер: 0 · Тетраэдров: 0</div>
+      </div>
+      <div id="status"></div>
+    </div>
+
+    <script type="module" src="/babylon.js"></script>
+  </body>
+</html>
