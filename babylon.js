@@ -339,7 +339,7 @@ function createScene() {
 
   const countInput = document.getElementById('cloud-count');
   document.getElementById('btn-delaunay').onclick = () => {
-    const n = Math.min(80, Math.max(4, parseInt(countInput.value, 10) || 20));
+    const n = Math.min(500, Math.max(4, parseInt(countInput.value, 10) || 20));
     countInput.value = n;
     loadGeometry(buildDelaunay(n, 4));
     ui.setStatus(`Построена триангуляция Делоне (${n} точек)`, 'ok');

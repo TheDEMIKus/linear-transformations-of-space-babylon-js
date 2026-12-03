@@ -1,6 +1,6 @@
 import { fmt, isZero } from './math.js';
 
-export function createUI({ algorithms, onChange, onReset, onClear }) {
+export function createUI({ algorithms, onChange, onReset}) {
   const select = document.getElementById('algo');
   const historyBox = document.getElementById('history');
   const countEl = document.getElementById('count');
@@ -331,10 +331,6 @@ export function createUI({ algorithms, onChange, onReset, onClear }) {
   document.getElementById('btn-reset').onclick = () => safe(() => {
     clearHistory();
     onReset();
-  });
-  document.getElementById('btn-clear').onclick = () => safe(() => {
-    clearHistory();
-    onClear();
   });
 
   renderHistory();
